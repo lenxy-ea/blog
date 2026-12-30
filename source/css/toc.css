@@ -1,0 +1,16 @@
+/* Fluid 的两行截断会连同嵌套的子目录一起隐藏。 */
+#toc-body .toc-list-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  -webkit-line-clamp: unset;
+  overflow-wrap: anywhere;
+}
+
+#toc-body .tocbot-list {
+  grid-column: 1 / -1;
+}
+
+#toc-body .tocbot-is-collapsed {
+  overflow: hidden;
+}

@@ -237,7 +237,7 @@ custom_js:
 
 # 指定自定义 .css 文件路径，用法和 custom_js 相同
 # The usage is the same as custom_js
-custom_css:
+custom_css: /css/toc.css
 
 # 网页访问统计
 # Analysis of website visitors
@@ -679,7 +679,7 @@ post:
 
     # 目录会选择这些节点作为标题
     # TOC will select these nodes as headings
-    headingSelector: "h2,h3,h4"
+    headingSelector: "h2,h3,h4,h5,h6"
 
     # 层级的折叠深度，0 是全部折叠，大于 0 后如果存在下级标题则默认展开
     # Collapse depth. If 0, all headings collapsed. If greater than 0, it will be expanded by default if there are sub headings
